@@ -7,62 +7,12 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
 body{background:#f2f2f2}
-.top{display:flex;justify-content:center;gap:8px;padding:10px;background:white}
-.top span{background:#f2f2f2;padding:10px 14px;border-radius:12px;font-size:20px}
-.logo{text-align:center;background:white;padding:10px}
-.logo b{color:#ff2d20;font-size:28px}
-.logo p{color:#ff2d20;font-weight:bold;font-size:12px}
-.div{margin:10px 15px;background:white;border:1px solid #eee;border-radius:10px;text-align:center;padding:12px;color:#ff2d20;font-weight:bold}
-.tabs{display:flex;gap:20px;overflow-x:auto;background:white;padding:12px 15px;white-space:nowrap;font-weight:bold;font-size:14px}
-.tabs span{cursor:pointer;padding-bottom:5px;color:#555}
-.tabs span.activo{color:#ff2d20;border-bottom:3px solid #ff2d20}
-.hero{background:#ff2d20;color:white;padding:20px 15px}
-.hero h1{font-size:30px;margin:8px 0 15px;font-style:italic}
-.hero select{width:100%;padding:14px;border-radius:10px;border:none;font-size:16px;font-weight:bold;text-align:center}
-.seccion{display:none}
-.seccion.activa{display:block}
-.card{background:white;margin:12px;border-radius:12px;padding:12px;border:1px solid #eee;border-left:4px solid #ff2d20}
-.teams{display:flex;justify-content:space-between;align-items:center;text-align:center}
-.teams b{font-size:14px}
-.mid span{background:#f2f2f2;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:bold;color:#666}
-.score{display:flex;gap:5px;justify-content:center;margin:10px 0;align-items:center}
-.score div{width:48px;height:48px;background:#f2f2f2;border-radius:10px}
-table{width:100%;border-collapse:collapse;background:white}
-th,td{padding:12px;text-align:center;border-bottom:1px solid #eee;font-size:14px}
-th{background:#ff2d20;color:white}
-.box{background:#f7f7f7;padding:10px;border-radius:10px;margin-top:10px;text-align:center}
-</style>
-</head>
-<body>
-<div class="top"><span>🔊</span><span>🌙</span><span>💬</span><span>🎵</span><span>👑</span><span>👤</span></div>
-<div class="logo"><b>⚡</b><p>INICIO</p></div>
-<div class="div">🏆 2ª DIV ▼</div>
-<div class="tabs">
-<span onclick="ver('clas',this)">CLASIFICACIÓN</span>
-<span onclick="ver('jor',this)" class="activo">📅 JORNADAS</span>
-<span onclick="ver('est',this)">📈 ESTADÍSTICAS</span>
-<span onclick="ver('ami',this)">🤝 AMISTOSOS</span>
-</div>
-
-<div id="clas" class="seccion">
-<div class="hero"><h1>Clasificación</h1></div>
-<table><tr><th>POS</th><th>EQUIPO</th><th>PTS</th></tr>
-<tr><td>1</td><td>Imperio FC</td><td><b>0</b></td></tr>
-<tr><td>2</td><td>Real Imperio</td><td><b>0</b></td></tr>
-<tr><td>3</td><td>Los Reyes</td><td><b>0</b></td></tr>
-<tr><td>4</td><td>Emperadores FC</td><td><b>0</b></td></tr>
-<tr><td>5</td><td>Galacticos</td><td><b>0</b></td></tr>
-<tr><td>6</td><td>Titanes FC</td><td><b>0</b></td></tr>
-</table>
-</div>
-
-<div id="jor" class="seccion activa">
-<div class="hero"><small>LA LIGA IMPERIO / CALENDARIO</small><h1>Jornadas y resultados</h1><select><option>Jornada 1</option><option>Jornada 2</option></select></div>
-<div class="card"><div class="teams"><b>IMPERIO FC</b><span class="mid"><span>● POR JUGAR</span></span><b>REAL IMPERIO</b></div><div class="score"><div></div><b>:</b><div></div></div></div>
-<div class="card"><div class="teams"><b>LOS REYES</b><span class="mid"><span>● POR JUGAR</span></span><b>EMPERADORES FC</b></div><div class="score"><div></div><b>:</b><div></div></div></div>
-<div class="card"><div class="teams"><b>GALACTICOS</b><span class="mid"><span>● POR JUGAR</span></span><b>TITANES FC</b></div><div class="score"><div></div><b>:</b><div></div></div></div>
-</div>
-
-<div id="est" class="seccion">
-<div class="hero"><h1>Estadísticas</h1></div>
-<div class="card"><b>🥇 Goleadores</b><br><br>1. Jugador 1 - Imperio FC - 0 goles<br>2. Jugador 2 - Real Imper
+.top{display:flex;justify-content:center;gap:8px;padding:10px;background:#f2f2f2}
+.top span{background:white;padding:10px 13px;border-radius:12px;font-size:19px}
+.logo{text-align:center;background:#f2f2f2;padding:5px 0 10px}
+.logo .caja{background:white;display:inline-block;padding:12px 50px;border-radius:12px;box-shadow:0 1px 5px #ddd}
+.logo b{color:#ff2d20;font-size:40px;font-style:italic}
+.logo p{color:#ff2d20;font-weight:900;font-size:12px;letter-spacing:1px}
+.div{margin:0 15px;background:white;border:1px solid #eee;border-radius:8px;text-align:center;padding:13px;color:#ff2d20;font-weight:900}
+.tabs{display:flex;gap:25px;overflow-x:auto;background:white;padding:14px 15px;white-space:nowrap;font-weight:900;font-size:14px;border-bottom:1px solid #eee}
+.tabs span{color:#333
